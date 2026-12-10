@@ -1,0 +1,35 @@
+ASSX TECH — PACOTE REVISADO | Conecta360, ProspectFlow CRM e FinControl
+
+ENUNCIADO
+Painel: https://equipe.assxtech.com.br/painel/guilherme-carvalho-ID01
+Consulta: 10/12/2026. Exige página + fluxo WhatsApp, dois sistemas completos e funcionais, temas livres. Critérios: criatividade, organização, usabilidade e originalidade. PHP indicado nas aulas 2–4; FunilPro recomendada, não obrigatória. O áudio dos vídeos não foi acessível. Confirme se o vídeo final exige integração ou formato adicional. O painel também exibe contador zerado; confirme o prazo com o suporte.
+
+01 CONECTA360
+Página responsiva e fluxo interativo com nome, catálogo e preços fictícios, FAQ, atendimento humano, Google Maps e diagnóstico de risco de 0–9. Mensagem montada localmente; não é integração com a API WhatsApp. O usuário confirma o envio no aplicativo. Em 01-conecta360/config.php, configure um número autorizado em formato internacional, somente dígitos, ou a variável WHATSAPP_NUMBER. Sem número, o fluxo oferece compartilhamento com escolha de contato. Não use dados reais de terceiros.
+
+02 PROSPECTFLOW
+CRM: cadastro, edição, exclusão, busca, filtros, exportação CSV, painel de etapas, funil visual, próximos passos e score manual (ICP 40, urgência 35, acesso 25). Altere a etapa pela edição do lead. Valores são estimativas mensais. A demonstração usa dados fictícios.
+
+03 FINCONTROL
+Receitas e despesas por mês, categorias, limite mensal, indicadores, extrato, CSV e simulador de redução de gastos. Valores em centavos inteiros no armazenamento. Simulação sem juros ou inflação, não é aconselhamento financeiro.
+
+INSTALAÇÃO
+Requisitos: PHP 8.1+ com sessões e permissão de gravação; não exige MySQL nem SQLite. Para teste local, extraia o ZIP, abra terminal na pasta assx_projetos e rode: php -S localhost:8000
+Abra http://localhost:8000/01-conecta360/ , http://localhost:8000/02-prospectflow/ e http://localhost:8000/03-fincontrol/ . O servidor embutido é para desenvolvimento, não para produção. Se necessário configure ASSX_DATA_DIR apontando para diretório privado gravável, fora da raiz pública. Por padrão, usa pasta assx-private-data irmã da raiz pública. Nunca coloque essa pasta dentro do public_html. Não publique o arquivo ZIP nem o manual com dados privados. Cada sistema oferece cadastro/login próprios ou demonstração temporária isolada. Não use credenciais reais. Contas persistem em arquivos JSON individuais com hashes de senha, bloqueios de escrita e substituição atômica. Não é um banco SQL.
+
+HOSPEDAGEM
+1. Escolha um servidor PHP com HTTPS, sessões e armazenamento persistente fora da raiz pública. Confirme essas condições antes de contratar. Não precisa comprar FunilPro.
+2. Suba as três pastas numeradas para a raiz pública, mantendo nomes originais. Configure o diretório privado conforme acima, com acesso restrito ao usuário do PHP.
+3. O número autorizado já está configurado em 01-conecta360/config.php. Confirme que pode ser divulgado publicamente. Teste a abertura do WhatsApp e o mapa.
+4. Abra os três endereços reais pelo navegador e em janela anônima. Teste cadastro, edição, login e exportação. Verifique se não é possível acessar os JSON por URL.
+5. Entregue os três URLs públicos no formulário oficial. Não envie o ZIP como substituto dos links sem autorização da banca.
+
+TESTES REALIZADOS
+- php -l nos seis arquivos PHP e node --check no JS: aprovados.
+- Chromium com DOM mínimo e script local: catálogo, link wa.me, diagnóstico alto 9/9, FAQ, voltar, reiniciar, link Maps aprovados. Navegação HTTP pelo Chromium foi bloqueada pelo ambiente; não houve teste visual completo.
+- Requisições HTTP ao PHP local: cadastro de conta, login/logout, gravação após nova sessão, criação, edição, exclusão, CSV e bloqueio de POST sem CSRF nos dois sistemas: aprovados.
+- Pendentes: teste visual completo, acessibilidade, carga, segurança aprofundada, simulador e score em navegador, teste externo de WhatsApp com destinatário autorizado e publicação HTTPS.
+- Não é produto de produção; sem recuperação de senha, verificação de e-mail, limites de login ou integração WhatsApp API. Use apenas dados fictícios. A aprovação depende da banca.
+
+DEFESA
+Conecta360: fluxo condicional no navegador, resumo enviado pelo próprio visitante. Score de risco = impacto + frequência + ausência de backup. CRM: score comercial transparente, funil e follow-up. FinControl: saldo = receita - despesa; orçamento disponível = limite - despesas. Dados persistem por conta. Explique de forma transparente o apoio da IA e suas próprias decisões, testes e ajustes.
