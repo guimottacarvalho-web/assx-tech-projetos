@@ -1,0 +1,6 @@
+assx-private-data/
+.env
+.env.*
+*.log
+*.zip
+__pycache__/
