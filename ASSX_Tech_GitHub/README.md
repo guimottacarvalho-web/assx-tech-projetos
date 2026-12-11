@@ -1,4 +1,4 @@
-# ASSX · Portfólio V3
+# ASSX · Portfólio V4 Premium Edition.1 Light
 
 Versão consolidada para **homologação e publicação demonstrativa**. Três aplicações PHP 8.4, sem dependências de execução externas, em um serviço Railway. Não substitui uma auditoria de produção independente. Use somente dados fictícios.
 
@@ -27,7 +27,7 @@ Acesse http://127.0.0.1:8080/ . Por padrão, dados de teste ficam em `assx-priva
 3. No Railway, serviço `assx-projetos` > Settings: confirme `Root Directory=/ASSX_Tech_GitHub`, porta 80, volume `/var/lib/assx-data` e healthcheck `/`. **Remova a configuração customizada Start Command anterior**, que força `php -S`. Deixe o Dockerfile fornecer o CMD `/usr/local/bin/start-assx`. Faça essa mudança em homologação primeiro; o ambiente anterior teve conflito de MPM do Apache. A nova imagem desabilita event/worker, habilita prefork e verifica a configuração na inicialização. A compilação/inicialização em Docker ainda precisa de teste no Railway.
 4. Variáveis: `PORT=80`, `ASSX_DATA_DIR=/var/lib/assx-data`, `ASSX_ENV=production`, `WHATSAPP_NUMBER` (já configurado na versão atual; confirme sem publicar o valor no GitHub), `ASSX_REGISTRATION=open` para permitir criação de contas fictícias durante a avaliação, ou `closed` para bloquear novos cadastros; login e demo permanecem disponíveis. O cadastro aberto tem limites simples, não é adequado a exposição pública ilimitada. Use HTTPS.
 5. Não crie outro domínio nem outro volume para substituir os existentes. Homologue com um volume separado e dados fictícios; valide `GET /` 200 e os três caminhos abaixo. Só então promova para o ambiente público, preservando volume e domínio.
-6. Faça os testes abaixo em janela anônima, confirme que a página contém `Versão 3.0` na raiz, valide dados de conta antiga (somente fictícios) e backup/restauração. Confirme que o arquivo `private/base.php` não é acessível pela internet. Se falhar, restaure o commit/configuração anterior; não apague os dados. Não faça rollback para a versão anterior após mudanças de orçamento sem avaliar compatibilidade de dados (a versão antiga não interpreta limites por mês).
+6. Faça os testes abaixo em janela anônima, confirme que a página contém `Versão 3.1 · Light` na raiz, valide dados de conta antiga (somente fictícios) e backup/restauração. Confirme que o arquivo `private/base.php` não é acessível pela internet. Se falhar, restaure o commit/configuração anterior; não apague os dados. Não faça rollback para a versão anterior após mudanças de orçamento sem avaliar compatibilidade de dados (a versão antiga não interpreta limites por mês).
 
 Links existentes:
 - https://assx-projetos-production.up.railway.app/01-conecta360/
@@ -47,3 +47,11 @@ A suíte HTTP cria dados temporários e reinicia o PHP local; a suíte JS testa 
 ## Operação
 
 O desenho atual usa JSON com trava por conta e gravação atômica, uma réplica e volume privado. Não escalonar horizontalmente. Limite de 1.000 registros por conta; limite de cadastro e login no servidor. Contas de teste não são apagadas automaticamente. Para uso empresarial com dados reais, adote banco transacional, backups/restauração testados, gestão de contas, política de privacidade, monitoramento, testes de carga e segurança independentes. Não divulgue o número de WhatsApp se não desejar recebimento público. As páginas usam `noindex` intencionalmente por serem demonstrações; não é controle de acesso.
+
+## Redesign V3.1 Light
+
+Veja `DESIGN-V31.md` para as mudanças visuais, resultados de QA e instruções de homologação. A versão original publicada não foi alterada.
+
+
+## V4 · Front-end e UX
+Consulte [DESIGN-V4.md](DESIGN-V4.md) para as quatro novas funcionalidades, instruções de homologação e resultados de QA. A V4 ainda não foi publicada. Para a suíte local de renderização, instale Playwright para Python e tenha Chromium disponível: `python tests/qa_render.py` (defina `CHROMIUM_PATH` se necessário). `tests/qa_browser.py` requer navegação HTTP real; não passou neste ambiente por bloqueio administrativo. Os resultados locais não certificam produção.

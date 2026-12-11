@@ -1,0 +1,37 @@
+PASS Portfólio V4 renderizado
+PASS Tema escuro ativado
+PASS Command Palette abre pelo teclado
+PASS Busca de atalho e destino
+PASS Escape fecha Command Palette
+PASS CRM demo renderizado
+PASS Busca instantânea CRM
+PASS Estado vazio dos filtros
+PASS Limpeza dos filtros
+PASS Ordenação por valor
+PASS Filtro por etapa
+PASS Score prévio calculado
+PASS Filtro mínimo de score
+PASS FinControl seis meses
+PASS Tabela de valores acessível
+PASS Conecta diagnóstico real no Chromium
+PASS WhatsApp destino e texto
+PASS Ação de download presente
+PASS Conteúdo TXT do relatório gerado
+PASS portfolio 320px sem overflow horizontal
+PASS conecta 320px sem overflow horizontal
+PASS crm 320px sem overflow horizontal
+PASS fin 320px sem overflow horizontal
+PASS portfolio 390px sem overflow horizontal
+PASS conecta 390px sem overflow horizontal
+PASS crm 390px sem overflow horizontal
+PASS fin 390px sem overflow horizontal
+PASS portfolio 768px sem overflow horizontal
+PASS conecta 768px sem overflow horizontal
+PASS crm 768px sem overflow horizontal
+PASS fin 768px sem overflow horizontal
+PASS portfolio 1440px sem overflow horizontal
+PASS conecta 1440px sem overflow horizontal
+PASS crm 1440px sem overflow horizontal
+PASS fin 1440px sem overflow horizontal
+PASS Sem exceções JS nas páginas testadas
+TOTAL: 36 aprovados

@@ -1,0 +1,9 @@
+No syntax errors detected in public/01-conecta360/config.php
+No syntax errors detected in public/01-conecta360/index.php
+No syntax errors detected in public/03-fincontrol/base.php
+No syntax errors detected in public/03-fincontrol/index.php
+No syntax errors detected in public/index.php
+No syntax errors detected in public/02-prospectflow/base.php
+No syntax errors detected in public/02-prospectflow/index.php
+No syntax errors detected in private/base.php
+No syntax errors detected in private/security.php

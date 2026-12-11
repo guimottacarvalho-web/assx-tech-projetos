@@ -1,0 +1,39 @@
+PASS Diagnóstico 1/1/1
+PASS Diagnóstico 1/1/2
+PASS Diagnóstico 1/1/3
+PASS Diagnóstico 1/2/1
+PASS Diagnóstico 1/2/2
+PASS Diagnóstico 1/2/3
+PASS Diagnóstico 1/3/1
+PASS Diagnóstico 1/3/2
+PASS Diagnóstico 1/3/3
+PASS Diagnóstico 2/1/1
+PASS Diagnóstico 2/1/2
+PASS Diagnóstico 2/1/3
+PASS Diagnóstico 2/2/1
+PASS Diagnóstico 2/2/2
+PASS Diagnóstico 2/2/3
+PASS Diagnóstico 2/3/1
+PASS Diagnóstico 2/3/2
+PASS Diagnóstico 2/3/3
+PASS Diagnóstico 3/1/1
+PASS Diagnóstico 3/1/2
+PASS Diagnóstico 3/1/3
+PASS Diagnóstico 3/2/1
+PASS Diagnóstico 3/2/2
+PASS Diagnóstico 3/2/3
+PASS Diagnóstico 3/3/1
+PASS Diagnóstico 3/3/2
+PASS Diagnóstico 3/3/3
+PASS Catálogo Link dedicado · R$ 690/mês
+PASS Catálogo Redundância de internet · R$ 390/mês
+PASS Catálogo Telefonia IP / PABX · R$ 149/mês
+PASS Catálogo Firewall gerenciado · R$ 299/mês
+PASS Catálogo Conexão entre unidades · Sob consulta
+PASS Menu de dúvidas e retorno
+PASS Mapa externo e retorno
+PASS Nome vazio rejeitado e texto tratado como texto
+PASS Reiniciar remove dados anteriores
+PASS Voltar restaura estado e permite recalcular
+PASS Sem telefone há alternativa explícita
+TOTAL: 38 aprovados

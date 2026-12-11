@@ -1,0 +1,3 @@
+'use strict';
+// Only a visual preference is stored; no account or business data.
+(()=>{let preference='system';try{const saved=localStorage.getItem('assx-theme');if(['light','dark','system'].includes(saved))preference=saved;}catch{}const media=matchMedia('(prefers-color-scheme: dark)');const apply=()=>{document.documentElement.dataset.theme=preference==='system'?(media.matches?'dark':'light'):preference;document.documentElement.dataset.themePreference=preference;window.dispatchEvent(new Event('assx-theme-change'));};apply();media.addEventListener('change',apply);window.assxTheme={get:()=>preference,set:(next)=>{if(!['light','dark','system'].includes(next))return;preference=next;try{localStorage.setItem('assx-theme',next);}catch{}apply();}};})();

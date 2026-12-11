@@ -1,0 +1,41 @@
+PASS Portfólio HTTP 200
+PASS Conecta360 HTTP 200 e número por variável
+PASS JS e CSS públicos
+PASS CSP sem unsafe-inline em scripts
+PASS Arquivos privados não acessíveis
+PASS Sessão HttpOnly e SameSite
+PASS CSRF rejeitado
+PASS Senha curta rejeitada
+PASS CRM cadastro de conta e estado vazio
+PASS CRM rejeita notação exponencial
+PASS CRM rejeita score inválido
+PASS CRM rejeita data inexistente
+PASS CRM cria lead e valor exato
+PASS CRM saída escapa XSS
+PASS CRM rejeita reenvio duplicado
+PASS CRM edita lead e pipeline
+PASS CRM rejeita edição obsoleta
+PASS CRM exportação CSV, moeda e fórmula neutralizada
+PASS CRM filtro etapa
+PASS CRM query em array não quebra
+PASS Isolamento de contas CRM
+PASS CRM ID de outra conta rejeitado
+PASS CRM persistência após logout/login
+PASS FinControl conta vazia
+PASS FinControl receita
+PASS FinControl rejeita milésimos
+PASS FinControl despesa e saldo exatos
+PASS FinControl orçamento por mês
+PASS FinControl orçamento de outro mês independente
+PASS FinControl edição e saldo
+PASS FinControl CSV mês selecionado
+PASS FinControl query em array não quebra
+PASS FinControl persistência após novo login
+PASS Dados recuperados após reiniciar PHP
+PASS CRM exclusão restaura estado vazio
+PASS FinControl exclusão e recálculo
+PASS Modo demo mantém amostra original
+PASS GET não regrava contas
+PASS JSON corrompido retorna 503 sem sobrescrever
+PASS Rate limiting: bloqueio após 10 tentativas por usuário
+TOTAL: 40 aprovados
